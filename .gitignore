@@ -1,0 +1,62 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===========================
+# Virtual Environment
+# ===========================
+.venv/
+venv/
+ENV/
+
+# ===========================
+# Data & Models (do NOT commit)
+# ===========================
+!data/
+!data/raw/
+data/raw/*
+!data/raw/.gitkeep
+!data/processed/
+data/processed/*
+!data/processed/.gitkeep
+!models/
+models/*
+!models/.gitkeep
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+
+# ===========================
+# IDE / Editor
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===========================
+# OS
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Jupyter Notebooks checkpoints
+# ===========================
+.ipynb_checkpoints/
+
+# ===========================
+# Streamlit
+# ===========================
+.streamlit/secrets.toml
